@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17162b">
+    <meta name="description" content="Cast a vote in the Lolcow of the Year poll and see the live results.">
+    <title>Lolcow of the Year</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="/" aria-label="Lolcow of the Year home">
+          <span class="brand-mark" aria-hidden="true">LC</span>
+          <span>LOLCOW <span class="brand-muted">OF THE YEAR</span></span>
+        </a>
+        <a class="header-link" href="/">The ballot <span aria-hidden="true">↗</span></a>
+      </header>
+      <main id="app" class="main-content" aria-live="polite">
+        <p class="loading">Loading the ballot…</p>
+      </main>
+      <footer class="site-footer">
+        <p>One vote per network every 24 hours. Temporary hashed network data helps deter repeats; no accounts or voter profiles.</p>
+        <a href="/admin">Candidate admin</a>
+      </footer>
+    </div>
+  </body>
+</html>
